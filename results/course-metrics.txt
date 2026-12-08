@@ -1,0 +1,32 @@
+==========================================================================================
+CLASSIFICATION METRICS SUMMARY
+==========================================================================================
+
+1. OVERALL METRICS
+--------------------------------------------------
+   Total Samples: 45615
+   Accuracy: 0.5482
+   Balanced Accuracy: 0.5319
+   Kappa Score: 0.2765
+   Matthews Corrcoef: 0.2768
+
+2. PER-CLASS METRICS
+------------------------------------------------------------------------------------------
+   Class        Precision  Recall     F1-Score   Specificity  Support 
+   Negative     0.4037     0.4689     0.4339     0.8725       7093    
+   Neutral      0.5823     0.5549     0.5682     0.6700       20673   
+   Positive     0.5775     0.5719     0.5747     0.7310       17849   
+
+3. AVERAGE METRICS
+--------------------------------------------------
+   Macro-Avg - Precision: 0.5211, Recall: 0.5319, F1: 0.5256
+   Micro-Avg - Precision: 0.5482, Recall: 0.5482, F1: 0.5482
+   Weighted-Avg - Precision: 0.5526, Recall: 0.5482, F1: 0.5499
+
+4. CONFUSION MATRIX
+--------------------------------------------------
+                          Predicted           
+                Negative   Neutral    Positive  
+   Negative     3326       2169       1598      
+   Neutral      3332       11471      5870      
+   Positive     1581       6061       10207     
